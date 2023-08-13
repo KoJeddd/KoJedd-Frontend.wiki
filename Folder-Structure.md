@@ -21,3 +21,7 @@ We'll only be focusing on the src folder which is the folder that really concern
     - generalStyles (Stores general styles like colors and fonts)
     - style.scss (will be compiled to styles.css)
     - tailwind.css (stores tailwind configurations)
+  - App.jsx
+  - main.jsx (instead of the usual index)
+  - store.js (to make our redux toolkit slices to be accessible everywhere in 
+    the application )
