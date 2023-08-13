@@ -3,4 +3,9 @@
 We'll only be focusing on the src folder which is the folder that really concerns you guys
 
 * src
-   - components
+  - components
+     - Cards
+     - Forms
+     - Icons
+     - Buttons
+     - Pagination
